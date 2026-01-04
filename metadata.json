@@ -1,0 +1,7 @@
+{
+  "name": "Zona Pet - Sistema de Gestión Veterinaria",
+  "description": "Software integral para clínicas veterinarias con módulos de hospitalización, cirugía, consulta, medicamentos e imagenología, incluyendo generación de historias clínicas en PDF.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
